@@ -193,8 +193,8 @@ export const submitSwap = async ({
 
 // ── Configuration ──────────────────────────────────────────────────────────────
 const fromTokenId =
-  'nep141:arb-0xaf88d065e77c8cc2239327c5edb3a432268e5831.omft.near'; // $USDC on Arbitrum
-const toTokenId = 'nep141:wrap.near'; // Native $NEAR
+  'nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1'; // $USDC on Arbitrum
+const toTokenId = 'nep141:eth-0xdac17f958d2ee523a2206206994597c13d831ec7.omft.near'; // Native $NEAR
 const amount = '0.5'; // Human-readable amount of the source token
 const quoteOnly = false; // Set to true to preview quote without executing
 
