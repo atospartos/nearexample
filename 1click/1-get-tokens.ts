@@ -17,7 +17,7 @@ import { displayTokensByBlockchain } from './utils';
  *
  */
 
-async function getAvailableTokens() {
+export async function getAvailableTokens() {
   try {
     console.log('Fetching available tokens...');
 
@@ -27,12 +27,12 @@ async function getAvailableTokens() {
     console.log(`Found ${tokens.length} available tokens:\n`);
 
     // Display tokens grouped by blockchain
-    displayTokensByBlockchain(tokens);
+    // displayTokensByBlockchain(tokens);
 
     // Show example token format
-    console.log(
-      `\n\n Response format example: \n\n ${JSON.stringify(tokens[0], null, 2)} \n`,
-    );
+    // console.log(
+    //   `\n\n Response format example: \n\n ${JSON.stringify(tokens[0], null, 2)} \n`,
+    // );
 
     return tokens;
   } catch (error) {

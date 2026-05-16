@@ -20,8 +20,7 @@ import { getAccount } from './near';
 const senderAccount = process.env.SENDER_NEAR_ACCOUNT as string;
 const senderPrivateKey = process.env.SENDER_PRIVATE_KEY as string;
 const depositAmount = NEAR.toUnits('0.001').toString();
-export const depositAddress =
-  '84e2dc2b3a7d866c6e8fead3dfd296bc9e6abcf8eeec295e8c29b099bf21fbc7'; // deposit address from getQuote
+const depositAddress = ''; // deposit address from getQuote
 
 export async function sendTokens(
   senderAccount: string,

@@ -1,0 +1,40 @@
+[
+{
+    "id": "USDC→USDC→HAPI→USDC→USDC",
+    "pathStr": "USDC(near) → USDC(avax) → HAPI(near) → USDC(bsc) → USDC(near)",
+    "profitPercent": 0.01999599980002653,
+    "testAmountUSD": 1,
+    "tokensInfo": [
+      {
+        "symbol": "USDC",
+        "assetId": "nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1",
+        "blockchain": "near",
+        "decimals": 6
+      },
+      {
+        "symbol": "USDC",
+        "assetId": "nep245:v2_1.omni.hot.tg:43114_3atVJH3r5c4GqiSYmg9fECvjc47o",
+        "blockchain": "avax",
+        "decimals": 6
+      },
+      {
+        "symbol": "HAPI",
+        "assetId": "nep141:d9c2d319cd7e6177336b0a9c93c21cb48d84fb54.factory.bridge.near",
+        "blockchain": "near",
+        "decimals": 18
+      },
+      {
+        "symbol": "USDC",
+        "assetId": "nep245:v2_1.omni.hot.tg:56_2w93GqMcEmQFDru84j3HZZWt557r",
+        "blockchain": "bsc",
+        "decimals": 18
+      },
+      {
+        "symbol": "USDC",
+        "assetId": "nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1",
+        "blockchain": "near",
+        "decimals": 6
+      }
+    ]
+  }
+]
