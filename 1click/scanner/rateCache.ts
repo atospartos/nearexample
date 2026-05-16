@@ -1,4 +1,3 @@
-import { Token } from './fastScanner';
 import { getQuote } from '../2-get-quote';
 import { config } from './config';
 import fs from 'fs';
